@@ -11,7 +11,7 @@ Prototipo di gioco 3D in prima persona, piccolo e giocabile, costruito da zero c
 
 ## Schermate
 
-Le schermate reali del prototipo sono nella cartella [`screenshots/`](screenshots/):
+Sono state prodotte quattro schermate reali del prototipo, incluse nella consegna locale nella cartella `screenshots/` (non caricate nel repository GitHub per non appesantirlo con immagini binarie):
 
 | File | Contenuto |
 | --- | --- |
