@@ -1,0 +1,9 @@
+# Cache e file generati da Godot
+.godot/
+*.import
+
+# Esportazioni e file locali
+export.cfg
+export_presets.cfg
+build/
+*.tmp
